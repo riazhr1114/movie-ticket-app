@@ -1,0 +1,33 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Avengers: Endgame",
+      "genre": "Action / Sci-Fi",
+      "availableSeats": 50,
+      "price": 250
+    },
+    {
+      "id": 2,
+      "title": "Interstellar",
+      "genre": "Sci-Fi / Drama",
+      "availableSeats": 30,
+      "price": 200
+    },
+    {
+      "id": 3,
+      "title": "KGF Chapter 2",
+      "genre": "Action / Drama",
+      "availableSeats": 40,
+      "price": 180
+    },
+    {
+      "id": 4,
+      "title": "RRR",
+      "genre": "Action / Drama",
+      "availableSeats": 35,
+      "price": 220
+    }
+  ],
+  "bookings": []
+}
